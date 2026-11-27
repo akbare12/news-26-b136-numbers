@@ -3,6 +3,7 @@ SPDX-License-Identifier: MIT
 MIT License
 
 Copyright (c) 2026 3euKp9iQTwuTv5PbxDA5TJepx5X6CVBffefQNphBMMCg
+Copyright (c) 2026 akbare12 — news-26-b136-numbers entry
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -21,3 +22,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+The entry image in this repository (entry.png) is released under the same
+MIT terms as the code that renders it.
